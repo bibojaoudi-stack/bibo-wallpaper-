@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIBO WALLPAPERS</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#05030c;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ text-align:center;padding:25px 10px;
+ background:radial-gradient(circle,#480078,#05030c);
+}
+.crown{font-size:45px;color:#c000ff}
+h1{font-size:36px;font-style:italic}
+h1 span{color:#bd00ff}
+.subtitle{letter-spacing:3px;font-size:12px}
+.quality{
+ border:2px solid #bd00ff;border-radius:30px;
+ padding:12px;margin:20px auto;max-width:95%;
+}
+h2{text-align:center;color:#d000ff}
+.gallery{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:12px;padding:12px;
+}
+.card{
+ background:#130a20;border:1px solid #b000ff;
+ border-radius:15px;overflow:hidden;text-align:center;
+}
+.card img{width:100%;height:160px;object-fit:cover}
+.info{padding:10px}
+.premium{color:#ffd52a;font-weight:bold}
+.price{font-size:21px;font-weight:bold}
+button{
+ width:100%;padding:12px 5px;
+ border:2px solid #d000ff;border-radius:25px;
+ background:linear-gradient(90deg,#480078,#a000ff);
+ color:white;font-weight:bold;
+}
+.free{color:#00ffae}
+.free-btn{background:#006b4d;border-color:#00ffae}
+footer{
+ text-align:center;padding:25px;color:#c000ff;
+ border-top:2px solid #a000ff;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="crown">♛</div>
+<h1>BIBO <span>WALLPAPERS</span></h1>
+<p class="subtitle">PREMIUM WALLPAPERS STORE</p>
+<div class="quality">
+💎 PREMIUM QUALITY • 4K • ONLY 1 DT
+</div>
+</header>
+
+<h2>⭐ PREMIUM COLLECTION ⭐</h2>
+<div class="gallery">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800">
+<div class="info">
+<p class="premium">🔒 PREMIUM CAR</p>
+<p class="price">1 DT</p>
+<button onclick="buy('Premium Car')">🛒 BUY NOW</button>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=800">
+<div class="info">
+<p class="premium">🔒 PREMIUM NIGHT</p>
+<p class="price">1 DT</p>
+<button onclick="buy('Premium Night')">🛒 BUY NOW</button>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500462918059-b1a0cb512f1d?w=800">
+<div class="info">
+<p class="premium">🔒 GAMING</p>
+<p class="price">1 DT</p>
+<button onclick="buy('Gaming')">🛒 BUY NOW</button>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=800">
+<div class="info">
+<p class="premium">🔒 OCEAN</p>
+<p class="price">1 DT</p>
+<button onclick="buy('Ocean')">🛒 BUY NOW</button>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800">
+<div class="info">
+<p class="premium">🔒 NATURE</p>
+<p class="price">1 DT</p>
+<button onclick="buy('Nature')">🛒 BUY NOW</button>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=800">
+<div class="info">
+<p class="premium">🔒 FOREST</p>
+<p class="price">1 DT</p>
+<button onclick="buy('Forest')">🛒 BUY NOW</button>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800">
+<div class="info">
+<p class="premium">🔒 PREMIUM ART</p>
+<p class="price">1 DT</p>
+<button onclick="buy('Premium Art')">🛒 BUY NOW</button>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&sat=-50">
+<div class="info">
+<p class="premium">🔒 IPHONE 4K</p>
+<p class="price">1 DT</p>
+<button onclick="buy('iPhone 4K')">🛒 BUY NOW</button>
+</div></div>
+
+</div>
+
+<h2>💚 FREE WALLPAPERS</h2>
+<div class="gallery">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800">
+<div class="info">
+<p class="free">FREE NATURE</p>
+<a href="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<button class="free-btn">FREE DOWNLOAD</button></a>
+</div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=800">
+<div class="info">
+<p class="free">FREE OCEAN</p>
+<a href="https://images.unsplash.com/photo-1518837695005-2083093ee35b">
+<button class="free-btn">FREE DOWNLOAD</button></a>
+</div></div>
+
+</div>
+
+<footer>
+<h2>BIBO WALLPAPERS ♛</h2>
+<p>Dream Bigger...</p>
+<p>© 2026 BIBO</p>
+</footer>
+
+<script>
+function buy(name){
+ alert(name+"\nPrice: 1 DT\nPayment setup is still required.");
+}
+</script>
+
+</body>
+</html>
